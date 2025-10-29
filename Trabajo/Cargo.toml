@@ -1,0 +1,10 @@
+[package]
+name = "Trabajo"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rsa = { version = "0.9.3", features = ["std", "sha2"] }
+rand = "0.8"
+sha2 = "0.10"
+pkcs8 = { version = "0.10", features = ["pem", "std"] } # Adicionar "std" e "pem"
